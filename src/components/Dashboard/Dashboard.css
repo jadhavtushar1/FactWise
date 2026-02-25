@@ -1,0 +1,27 @@
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+}
+
+.dashboard__main {
+  flex: 1;
+  padding: var(--space-lg);
+}
+
+.dashboard__content {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.dashboard__grid-section {
+  margin-top: var(--space-md);
+}
+
+.dashboard__section-title {
+  margin: 0 0 var(--space-sm) 0;
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--color-text);
+}

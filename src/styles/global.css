@@ -1,0 +1,50 @@
+@import './variables.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Reusable utility classes */
+.util-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.util-text-muted {
+  color: var(--color-text-muted);
+}
+
+.util-text-sm {
+  font-size: var(--text-sm);
+}
+
+.util-font-medium {
+  font-weight: var(--font-medium);
+}
+
+.util-font-semibold {
+  font-weight: var(--font-semibold);
+}
